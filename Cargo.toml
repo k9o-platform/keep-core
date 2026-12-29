@@ -1,0 +1,82 @@
+[workspace]
+# tools/ is the signing job's key-manifest tool (publish = false). The FFI crates keep their own lock files.
+members = ["tools"]
+exclude = ["ffi-wasm", "ffi-uniffi"]
+
+[package]
+name = "k9o-keep-core"
+version = "1.1.0"
+edition = "2021"
+rust-version = "1.91"
+license = "Apache-2.0"
+description = "Keep — the portable guardrail core. One backend-agnostic engine (normalize -> deny -> output stream-filter) behind the Moat + Barbican SDKs; the local-decision half of Rampart + Warden."
+repository = "https://github.com/k9o-platform/keep-core"
+keywords = ["llm", "guardrails", "prompt-injection", "ai-safety", "agents"]
+categories = ["text-processing", "wasm"]
+readme = "README.md"
+# The published package carries the library, the production root set and the docs, and nothing else (a whitelist, so
+# nothing a build or CI job leaves in the checkout can ride along). Test root material (the test root set, the unit
+# tests and vectors that hold its seeds) and the repo's scripts and CI files stay in the repository: a build with the
+# test root cfg reads roots/test.json from the repository and does not compile from the package.
+include = [
+  "/Cargo.toml",
+  "/Cargo.lock",
+  "/LICENSE",
+  "/NOTICE",
+  "/README.md",
+  "/roots/README.md",
+  "/roots/production.json",
+  "/src/**/*.rs",
+  "!/src/trust_tests.rs",
+]
+
+[lib]
+# cdylib = the canonical Wasm/native artifact the host embeds; rlib = the in-tree
+# test + conformance harness. One core, compiled once, runs everywhere.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+aho-corasick = "1"
+unicode-normalization = "0.1"
+# BLAKE3 content-hash pre-filter (Barbican): hash the normalized input to
+# short-circuit re-scanning identical content (a transparent verdict memoization).
+# `pure` (+ no default features) = pure-Rust everywhere, NO C compiled (blake3
+# declares `cc` as a build-dep but never invokes it under `pure`) — keeps the
+# core C-FFI-free + wasm32-clean (no-FFI gate + forbid(unsafe) ethos; native↔wasm
+# parity over raw native hashing speed, which is moot for a pre-filter).
+blake3 = { version = "1", default-features = false, features = ["pure"] }
+
+# Barbican signed-ruleset verification, in-core, for every binding:
+# one verifier, no host-supplied crypto. ES256 (ECDSA P-256, SHA-256), raw r||s, because every Barbican private key
+# lives in Azure Key Vault and AKV offers no Ed25519 keys (so the known answer is AKV's raw output). p256 gates its
+# verifier behind the `ecdsa` feature, which also compiles the signer in; the library never calls it, and a test
+# bans the DER parser and any environment read from the verifier. No default features (no pkcs8/pem). Pinned EXACT
+# so the platform trusts one version.
+p256 = { version = "=0.13.2", default-features = false, features = ["ecdsa"] }
+# The strict JSON reader (duplicate keys refused) is a serde visitor; serde_json alone keeps the last duplicate.
+serde = { version = "1", default-features = false, features = ["alloc"] }
+# The key manifest and the ruleset manifest are compact JWS: base64url + JSON. Pure Rust, alloc-only.
+serde_json = { version = "1", default-features = false, features = ["alloc"] }
+base64 = { version = "0.22", default-features = false, features = ["alloc"] }
+# `ruleset_digest` only: SHA-256 of the canonical ruleset bytes, so a client can cross-check a manifest's
+# `artifact_hash` without the canonical bytes ever leaving the core, and the root-key fingerprints.
+sha2 = { version = "0.10", default-features = false }
+
+[dev-dependencies]
+# Signing is needed only to build the known-answer vectors; it is not in the library. RFC 6979 deterministic
+# signatures, so the committed vector is reproducible byte for byte.
+p256 = { version = "=0.13.2", features = ["ecdsa"] }
+
+# The test root set is selected by the rustc cfg `k9o_test_trust_root`, never by a cargo feature: only the top-level
+# build sets it (RUSTFLAGS="--cfg k9o_test_trust_root"), so no dependent crate and no feature unification can turn it
+# on. There is no build script, so nothing in the build can emit it either.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(k9o_test_trust_root)'] }
+
+[profile.release]
+# Fail-closed at the lowest level: a core bug traps rather than unwinds, and the
+# host treats an aborted call as a deny (see lib.rs fail-closed semantics).
+panic = "abort"
+opt-level = "z"
+lto = true
+strip = true

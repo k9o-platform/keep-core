@@ -1,0 +1,33 @@
+[package]
+name = "k9o-keep-core-ffi-wasm"
+version = "1.1.0"
+edition = "2021"
+rust-version = "1.91"
+license = "Apache-2.0"
+description = "Keep — the Wasm-callable export surface over k9o-keep-core. wasm-bindgen bindings the Moat + Barbican JS/TS SDKs embed (browser + Bun). The pure core stays serde/wasm-free; all marshaling lives here."
+repository = "https://github.com/k9o-platform/keep-core"
+# Not a crates.io package: it ships only inside the engine bundle (npm, PyPI, Maven, NuGet, Go, gem, Swift).
+publish = false
+
+[lib]
+# cdylib = the wasm32 artifact wasm-pack consumes; rlib = native unit tests over
+# the pure DTO<->core conversions (the #[wasm_bindgen] wrappers are thin).
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+k9o-keep-core = { path = ".." }
+# Exact: the wasm-bindgen CLI that generates the JS glue must be this same version. CI installs exactly the
+# lockfile's version (`cargo install --locked`) and the release check refuses any other on PATH.
+wasm-bindgen = "=0.2.130"
+js-sys = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde-wasm-bindgen = "0.6"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+
+[lints.rust]
+# The test root set is the rustc cfg `k9o_test_trust_root`, set only by the top-level build's RUSTFLAGS.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(k9o_test_trust_root)'] }

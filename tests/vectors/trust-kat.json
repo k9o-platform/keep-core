@@ -1,0 +1,1174 @@
+{
+  "format": 3,
+  "keyManifest": {
+    "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.Q6gO2fRP7xZAiBolc5thsDX46_yRQTco6-hNFXvrRSL9m3x0dfY3VwkeyigB8DkVCxTDqT3LZJ3NQCX6qtpqUA",
+    "sequence": 1,
+    "trustedKids": [
+      "kat-test-key-1"
+    ]
+  },
+  "keyManifestCases": [
+    {
+      "expect": "ok",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.Q6gO2fRP7xZAiBolc5thsDX46_yRQTco6-hNFXvrRSL9m3x0dfY3VwkeyigB8DkVCxTDqT3LZJ3NQCX6qtpqUA",
+      "name": "valid_root_signed",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "ok",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1iIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.AkMLygBrAe0Se4taCHmDfxZ5YlzlIdg3Oojq05ZsO0PZel_e8E3WnfYysGYUkgZ8JNzZ8a8avuEWofCdnE0Y4Q",
+      "name": "valid_backup_root_signed",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "ok",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.Q6gO2fRP7xZAiBolc5thsDX46_yRQTco6-hNFXvrRSICZIOKignIqfbhNdf-D8bqsdI3BGlMOecmeaTIUYi7AQ",
+      "name": "high_s_as_the_key_manager_may_return_it",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "signature_invalid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.eW2T6O3rmMz_9HZpJ_MOqOTAIqLyjJ1TG5sSdUbkcGAPfdc6Tro9pkLrRKqgJk9YPfL9RBcBQlShSvEA8nr4Yw",
+      "name": "signed_by_ruleset_key_not_root",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "signature_invalid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.GSH5_XZ8D15c46UKFqUQKxLD3Tzp7dLbkjkBfumW39UzFyMQQCmyRqSriLRvVbmr4z1stmGJ0Tfwhp0_SxMKmg",
+      "name": "signed_by_other_key",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "unknown_kid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6Ims5by1iYXJiaWNhbi1yb290LXYxIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.W3MJRMvVgz4epyyvBPocZI7pQm0HrVb3615lpc1usXr8tSTlSnrSgpN3SL_YLODZd3lM9WpQ0tcqB2kIESIg2A",
+      "name": "unknown_root_kid",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "revoked_kid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1yZXZva2VkLTEiLCJ0eXAiOiJrOW8uYmFyYmljYW4ua2V5cy52MiJ9.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.Is1eOv3aVOiFBRUbgaqCcaJYWMbEIN4Lx2uUctYtMENsQ93m0fvYDr-hWRSnGbVkSgM92hpkUXNVxLUbSAr_7A",
+      "name": "revoked_root_kid",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "revoked_kid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1yZXZva2VkLTEiLCJ0eXAiOiJrOW8uYmFyYmljYW4ua2V5cy52MiJ9.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.efDRv_38hJp7O_JXVuFCN-G489jtme2qXNj_awFZV_ATr3iMcGbDOgxAO6sYqDOfKPyTwyys7QDGnCMUOAuaJw",
+      "name": "revoked_root_kid_with_another_key",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "root_pin_mismatch",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1waW4tMSIsInR5cCI6Ims5by5iYXJiaWNhbi5rZXlzLnYyIn0.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.lNef3kKDrlP295eImDXyxpbBZ7-pE2FvGWkT6WrYSR4sSPqiNNCy-zvNRs11g-n1rPoj4MGHDUa1iXjHEF86PA",
+      "name": "known_root_kid_whose_key_fails_its_spki_pin",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "key_conflict",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiNE5tY3F4eUM4LVVvWlFvMzF1NlhpM2s1UmFvX2dPN1kxSHlEdGhZU2xMZyIsInkiOiJtd0lxVmpTbUFRUTg1SXp1REtDWEFxTG9OTXBESFdIems2cmMxWkk1cEVvIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjIsInZlcnNpb24iOjJ9.OmpNUQ19cGnUyqARJ9-xHy04UE8z5knUxQFjE_REiX6O8wRR-AaALbrszGzuhA2WQ3_Y5903zHn0O17oZyJ9ug",
+      "name": "ruleset_kid_reused_for_another_key",
+      "preloadJws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.Q6gO2fRP7xZAiBolc5thsDX46_yRQTco6-hNFXvrRSL9m3x0dfY3VwkeyigB8DkVCxTDqT3LZJ3NQCX6qtpqUA",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "outside_key_window",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1leHBpcmVkLTEiLCJ0eXAiOiJrOW8uYmFyYmljYW4ua2V5cy52MiJ9.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.iowxLTgTB1KVjzRMpw43Sbhm_WvyqvYHdGJB9tFFi1Q6mYcpHKg0I06b8XhHOkqfb_xXvGG5D0NEpur9gDol8A",
+      "name": "expired_root",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "bad_algorithm",
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.rOCkTPnEFx_qiZrX35fiCPH8jObnQLQ1xybBXhOm1VAWcWS2_8WmbP14Lu2P2whqAWx0UWIdFN1y6fRJWD9nqw",
+      "name": "header_alg_eddsa",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "bad_algorithm",
+      "jws": "eyJhbGciOiJub25lIiwia2lkIjoiYmFyYmljYW4tdGVzdC1yb290LWEiLCJ0eXAiOiJrOW8uYmFyYmljYW4ua2V5cy52MiJ9.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.2iE23MH8yV5w9c5135QlFDy-fkI4TcAXfnZ75nMKdW2-Ww14p80BZVPPR33YGFiMc6bF1FhMlsG94wNfl4V1Qw",
+      "name": "header_alg_none",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "header_member_refused",
+      "jws": "eyJhbGciOiJFUzI1NiIsImp3ayI6eyJrdHkiOiJFQyJ9LCJraWQiOiJiYXJiaWNhbi10ZXN0LXJvb3QtYSIsInR5cCI6Ims5by5iYXJiaWNhbi5rZXlzLnYyIn0.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.djjFhiW_DOWd3_rBEqc8_15JukbQMYkSoyzcPp3EDkucDn9tk2NrV5mDMGQGK8_jZUVUfgRV9NYeL_jk7TFwKQ",
+      "name": "extra_header_member_jwk",
+      "releaseExpect": "header_member_refused"
+    },
+    {
+      "expect": "signature_invalid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.MEUCIEOoDtn0T-8WQIgaJXObYbA1-Ov8kUE3KOvoTRV760UiAiEA_Zt8dHX2N1cJHsooAfA5FQsUw6k9y2SdzUAl-qraalA",
+      "name": "der_signature",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "signature_non_canonical",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.Q6gO2fRP7xZAiBolc5thsDX46_yRQTco6-hNFXvrRSL_____AAAAAP__________vOb6racXnoTzucrC_GMlUQ",
+      "name": "s_not_below_n",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "payload_not_canonical",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsICJrZXlzIjpbeyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwibm90X2JlZm9yZSI6IjIwMjYtMDEtMDFUMDA6MDA6MDBaIiwicHVibGljX2tleSI6eyJjcnYiOiJQLTI1NiIsImt0eSI6IkVDIiwieCI6Ik1EckJHUVI5X19XdS1BbVdJbkFnVE5tMVFyVlFoUzhJem51MmpESlhwRFkiLCJ5IjoicnZpX0I0RlFhdVhnT1g1QkQzelZPaFFxYXA0OTZkenFzQW04QndpdTNVQSJ9LCJzdGF0dXMiOiJhY3RpdmUifV0sInNlcXVlbmNlIjoxLCJ2ZXJzaW9uIjoyfQ.ISQAl5h23U3eyP7cEUvW2Pi8mc9vD3GmaaxOah_2jZINsLbLYlExNHlP7_nJFy3ghptZbIDh7YNKX9333foVFg",
+      "name": "non_canonical_payload_bytes",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "malformed",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInNlcXVlbmNlIjo5LCJ2ZXJzaW9uIjoyfQ.itWSbX7N8nIM14rFsn_9CitR22nd648MbP77Am2gMYHjO9T40IEDHVUacibQoOA1EZc5rKbP2h1LDrpGOxKEkg",
+      "name": "duplicate_payload_member",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "malformed",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwibm90ZSI6IngiLCJzZXF1ZW5jZSI6MSwidmVyc2lvbiI6Mn0.kYX0XmZIDrLSS0Gd70nhfhUMYFufEX1RQhSB0nVedybkjukcE7WAX3WELXVTgO3Rf0BHkFAwFpmMFqbxJKpxKg",
+      "name": "unknown_payload_member",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "wrong_typ",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjEifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.laTJQElnJWubTYdeGeHHGUrYhn6PwwxVK8iMY2mrSkerjavlzcy2VLe2OoKzonMUIC5rFklzwvGHPlfJOhD7jg",
+      "name": "previous_typ_keys_v1",
+      "releaseExpect": "wrong_typ"
+    },
+    {
+      "expect": "upgrade_required",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjMifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.7gmJNm-uzIJBPrH489Kc9Ke8UffgvMU-l7LTBRNclyuQ2Esgc6SHHJJ9arDTj5FCT4CmM9IdYsJNftrh_rhTNA",
+      "name": "newer_typ_keys_v3",
+      "releaseExpect": "upgrade_required"
+    },
+    {
+      "expect": "upgrade_required",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjN9.lYQrNa9FOOFXmeGJeYyUCRz25OHou-NKGs7SWmEpKA9avzbiL2dPqrb6HBjWYIy8mm9kk2XFeLaEZ9x8bv77ug",
+      "name": "newer_payload_version",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "wrong_typ",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjEsInZlcnNpb24iOjJ9.HV4DwpTN4CPVTn4UYi8kR91aq7CUVekcfPMS1nEYeqqJ5l6xVXHuQGnvcbF2J5tRj3UxKBifP2TSL3C8qseTGw",
+      "name": "manifest_typ_where_keys_expected",
+      "releaseExpect": "wrong_typ"
+    },
+    {
+      "expect": "sequence_rollback",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjQsInZlcnNpb24iOjJ9.ZAdgcMqguUY5EPeV8uRvHz6ay7qZ1ZggMNsR39jkMdevHD2Jqzv4LGfCOEk33vZrhQrWcokb8aXdNjPa-q6oqA",
+      "name": "sequence_going_down",
+      "preloadJws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjUsInZlcnNpb24iOjJ9.Sjq9am7Ozlji89VJVfiYUpifaEW5tGVS6Os5TKnn4YmCvV6o5awLzJbc5lAO1HsAaJBBSrUgu_SGfsMEoS6GYw",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "sequence_conflict",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9LHsiYWxnIjoiRVMyNTYiLCJraWQiOiJrYXQtdGVzdC1rZXktMiIsIm5vdF9iZWZvcmUiOiIyMDI2LTAxLTAxVDAwOjAwOjAwWiIsInB1YmxpY19rZXkiOnsiY3J2IjoiUC0yNTYiLCJrdHkiOiJFQyIsIngiOiI0Tm1jcXh5QzgtVW9aUW8zMXU2WGkzazVSYW9fZ083WTFIeUR0aFlTbExnIiwieSI6Im13SXFWalNtQVFRODVJenVES0NYQXFMb05NcERIV0h6azZyYzFaSTVwRW8ifSwic3RhdHVzIjoiYWN0aXZlIn1dLCJzZXF1ZW5jZSI6NSwidmVyc2lvbiI6Mn0.8ISzmp8fJ2OfSj3qA5ak2xV0aotUGSohEcRAlRt3851lnPgvU6WufkvPD8nSZmJ9iI9cBemGWj5NcgnUmbLZiQ",
+      "name": "equal_sequence_other_contents",
+      "preloadJws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjUsInZlcnNpb24iOjJ9.Sjq9am7Ozlji89VJVfiYUpifaEW5tGVS6Os5TKnn4YmCvV6o5awLzJbc5lAO1HsAaJBBSrUgu_SGfsMEoS6GYw",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "ok",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1iIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjUsInZlcnNpb24iOjJ9.qGAPC6J4uDko_G7_o4dGDbcHyf99_7kmxHC_uot8wZj5KmMmf6W9Bww7KUC9Rkd0G3sUZvJALP3gfjGybaxwEg",
+      "name": "equal_sequence_same_payload_bytes_other_root",
+      "preloadJws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9XSwic2VxdWVuY2UiOjUsInZlcnNpb24iOjJ9.Sjq9am7Ozlji89VJVfiYUpifaEW5tGVS6Os5TKnn4YmCvV6o5awLzJbc5lAO1HsAaJBBSrUgu_SGfsMEoS6GYw",
+      "releaseExpect": "unknown_kid"
+    },
+    {
+      "expect": "malformed",
+      "jws": "a.b",
+      "name": "not_a_jws",
+      "releaseExpect": "malformed"
+    },
+    {
+      "expect": "malformed",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImJhcmJpY2FuLXRlc3Qtcm9vdC1hIiwidHlwIjoiazlvLmJhcmJpY2FuLmtleXMudjIifQ.eyJpc3N1ZWRfYXQiOiIyMDI2LTEwLTAxVDAwOjAwOjAwWiIsImtleXMiOlt7ImFsZyI6IkVTMjU2Iiwia2lkIjoia2F0LXRlc3Qta2V5LTEiLCJub3RfYmVmb3JlIjoiMjAyNi0wMS0wMVQwMDowMDowMFoiLCJwdWJsaWNfa2V5Ijp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTURyQkdRUjlfX1d1LUFtV0luQWdUTm0xUXJWUWhTOEl6bnUyakRKWHBEWSIsInkiOiJydmlfQjRGUWF1WGdPWDVCRDN6Vk9oUXFhcDQ5NmR6cXNBbThCd2l1M1VBIn0sInN0YXR1cyI6ImFjdGl2ZSJ9LHsiYWxnIjoiRVMyNTYiLCJraWQiOiJ3ZWFrLWtleSIsIm5vdF9iZWZvcmUiOiIyMDI2LTAxLTAxVDAwOjAwOjAwWiIsInB1YmxpY19rZXkiOnsiY3J2IjoiUC0yNTYiLCJrdHkiOiJFQyIsIngiOiJNRHJCR1FSOV9fV3UtQW1XSW5BZ1RObTFRclZRaFM4SXpudTJqREpYcERZIiwieSI6IkFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUEifSwic3RhdHVzIjoiYWN0aXZlIn1dLCJzZXF1ZW5jZSI6MSwidmVyc2lvbiI6Mn0.txwsKpoIPvK6K0wnIAnUGD5RVhSh-KSD-Rf9eaMVbFRVFSHFRk7kbZa43vciHtUBa5vjp3-vrwgDosODcUmGlQ",
+      "name": "off_curve_key_listed",
+      "releaseExpect": "unknown_kid"
+    }
+  ],
+  "manifestCases": [
+    {
+      "expect": "ok",
+      "info": {
+        "artifact_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "artifact_url": "https://api.k9o.io/barbican/ruleset/42",
+        "ruleset_version": 42,
+        "signing_key_kid": "kat-test-key-1",
+        "valid_until": 1791763200
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6IjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwidmVyc2lvbiI6M30.o3yQ1KmHIp2yK0WQxCfVpinPCHvfmmPbSGW3NTBP0GICfHjBPdk0jy3S9JjJ53lgNpEUZtlx4KQdvuzrnPreHg",
+      "name": "valid"
+    },
+    {
+      "expect": "signature_invalid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6IjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwidmVyc2lvbiI6M30.7BQSRm3rTLduYq2-sOnCnu6hNulzFwDGcK3FZjkk1iFV8Hy8rOVDu3hwDzYoyH0ql9V9CTHsPiG87kAK_68zmA",
+      "name": "signed_by_other_key_under_trusted_kid"
+    },
+    {
+      "expect": "unknown_kid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6Im5vcGUiLCJ0eXAiOiJrOW8uYmFyYmljYW4ubWFuaWZlc3QudjMifQ.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoibm9wZSIsInZhbGlkX3VudGlsIjoiMjAyNi0xMC0xMlQwMDowMDowMFoiLCJ2ZXJzaW9uIjozfQ.REJHh4tERUZjT-YpIRoelA3xH3UGR2vilXU-8bn9MHVIhExspuLfFgKgS6oTlAejp5x9ziv2P6ivVBp3pLu9Aw",
+      "name": "unknown_kid"
+    },
+    {
+      "expect": "kid_mismatch",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoib3RoZXIiLCJ2YWxpZF91bnRpbCI6IjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwidmVyc2lvbiI6M30.WtvZU6ztLnynlnYwky9lLif5ObTGLUcvWw5ungLg52glbwTkJvjp8pweyoEjrp_ljSuYNpPLoWZ6LOwJ5K7Juw",
+      "name": "payload_kid_differs_from_header_kid"
+    },
+    {
+      "expect": "malformed",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWIiLCJhcnRpZmFjdF91cmwiOiJodHRwczovL2FwaS5rOW8uaW8vYmFyYmljYW4vcnVsZXNldC80MiIsImNyZWF0ZWRfYXQiOiIyMDI2LTEwLTA0VDAwOjAwOjAwWiIsInJ1bGVzZXRfdmVyc2lvbiI6NDIsInNpZ25pbmdfa2V5X2tpZCI6ImthdC10ZXN0LWtleS0xIiwidmFsaWRfdW50aWwiOiIyMDI2LTEwLTEyVDAwOjAwOjAwWiIsInZlcnNpb24iOjN9.cokl5eDccpOkl5MflmOgSe-8-TBNMwpAPRzh2RTvS6OujwyHtFagvDeOoZq0GwrOPJ2hHH7zVB_tt7JvfizfoA",
+      "name": "bad_artifact_hash"
+    },
+    {
+      "expect": "wrong_typ",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYyIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6IjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwidmVyc2lvbiI6M30.KPU9yQll2krzw103M1-HD2ORJvcYjXm8TJFb7Ns-5LY-HDaKZzWHW7zMyUbkc6MORvmE9fzqp4AeoTEa7AmUJw",
+      "name": "previous_typ_manifest_v2"
+    },
+    {
+      "expect": "malformed",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldFZlcnNpb24iOjQyLCJydWxlc2V0X3ZlcnNpb24iOjQyLCJzaWduaW5nX2tleV9raWQiOiJrYXQtdGVzdC1rZXktMSIsInZhbGlkX3VudGlsIjoiMjAyNi0xMC0xMlQwMDowMDowMFoiLCJ2ZXJzaW9uIjozfQ._-pLgLtyCnFrfpMl-qFjfn5Xy69Mrfg4MMuQnYwMMzLpgjyQvGlJqGunQ23jJJrIG8ReQ3nEmJYBMl8N2kNzDQ",
+      "name": "camel_case_member"
+    },
+    {
+      "expect": "bad_algorithm",
+      "jws": "eyJhbGciOiJFZERTQSIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6IjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwidmVyc2lvbiI6M30.F2OZPEJOck9uALa3-vVk5qhXwUszrVrtly6Xm7-ojZ7E-9d8kMv-5D5K9PJ2thLhrL9946b-Gp_QD4z96vid2A",
+      "name": "header_alg_eddsa"
+    },
+    {
+      "expect": "signature_invalid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6IjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwidmVyc2lvbiI6M30.MEUCIQCjfJDUqYcinbIrRZDEJ9WmKc8Ie9-aY9tIZbc1ME_QYgIgAnx4wT3ZNI8t0vSYyed5YDaRFGbZceCkHb7s65z63h4",
+      "name": "der_signature"
+    },
+    {
+      "expect": "payload_not_canonical",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.ewogICJhcnRpZmFjdF9oYXNoIjogImFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEiLAogICJhcnRpZmFjdF91cmwiOiAiaHR0cHM6Ly9hcGkuazlvLmlvL2JhcmJpY2FuL3J1bGVzZXQvNDIiLAogICJjcmVhdGVkX2F0IjogIjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwKICAicnVsZXNldF92ZXJzaW9uIjogNDIsCiAgInNpZ25pbmdfa2V5X2tpZCI6ICJrYXQtdGVzdC1rZXktMSIsCiAgInZhbGlkX3VudGlsIjogIjIwMjYtMTAtMTJUMDA6MDA6MDBaIiwKICAidmVyc2lvbiI6IDMKfQ.adqMQQkADWVKpLobCsvEgKo0QbphTzluvghDWLqEbPdQG-ibPbea5V57lCZoDthz9ECsypvIlVIWt60yoQ3-ag",
+      "name": "non_canonical_payload_bytes"
+    },
+    {
+      "expect": "ok",
+      "info": {
+        "artifact_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "artifact_url": "https://api.k9o.io/barbican/ruleset/42",
+        "ruleset_version": 42,
+        "signing_key_kid": "kat-test-key-1",
+        "valid_until": 1790000000
+      },
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6MTc5MDAwMDAwMCwidmVyc2lvbiI6M30.pz4dLoJt9Xjx6TKvjqDgROwqEyP7RswjRsHCnZECrRiS6yoa1lXyXQ-tw3rYHcaaBejCxJLRyF2N-VnM4fiR_A",
+      "name": "valid_until_is_now"
+    },
+    {
+      "expect": "manifest_expired",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6MTc4OTk5OTk5OSwidmVyc2lvbiI6M30.Js1QsLtKo9LG1rfQM7x6RxbpJkZrhA45rdN6S61iqtVGjxuD7gsqypQIwO7BaMjNKZ0FVXC2zrI5r1vW6eAgpw",
+      "name": "valid_until_before_now"
+    },
+    {
+      "expect": "signature_invalid",
+      "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImthdC10ZXN0LWtleS0xIiwidHlwIjoiazlvLmJhcmJpY2FuLm1hbmlmZXN0LnYzIn0.eyJhcnRpZmFjdF9oYXNoIjoiYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYSIsImFydGlmYWN0X3VybCI6Imh0dHBzOi8vYXBpLms5by5pby9iYXJiaWNhbi9ydWxlc2V0LzQyIiwiY3JlYXRlZF9hdCI6IjIwMjYtMTAtMDRUMDA6MDA6MDBaIiwicnVsZXNldF92ZXJzaW9uIjo0Miwic2lnbmluZ19rZXlfa2lkIjoia2F0LXRlc3Qta2V5LTEiLCJ2YWxpZF91bnRpbCI6MTc4OTk5OTk5OSwidmVyc2lvbiI6M30.7KQl_l4VaVAve7LBhGPLlbvmqYshDsLgPD0svXvwocxRiceG7XcLZd4hg1fA8F_IbuK7OBYr4OCnJy455Zm41A",
+      "name": "expired_and_signed_by_other_key"
+    }
+  ],
+  "note": "PUBLIC test keys. Replay with a build that trusts the test root set; every `expect` is `ok` or a closed reason token.",
+  "now": 1790000000,
+  "rulesetCases": [
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "unknown_kid",
+      "loadKeys": false,
+      "name": "no_key_manifest_loaded",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "ok",
+      "loadKeys": true,
+      "name": "valid_v42",
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42,
+      "version": 42
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3VcmzydKQIYpiDmMxPFdIxF5C14aAPOZrs014LN4xJCkg==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "ok",
+      "loadKeys": true,
+      "name": "high_s_as_the_key_manager_may_return_it",
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42,
+      "version": 42
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP DATABASE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "7af32bc2805af4a5f0039c7074a0dcb9b9d41d7e3847b00b291b8c79f3586459",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "tampered_rule",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3X/////AAAAAP//////////vOb6racXnoTzucrC/GMlUQ==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "signature_non_canonical",
+      "loadKeys": true,
+      "name": "s_not_below_n",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "MEUCIAPuHvjqCnbSt66SPDi+Njp+dPn2WaGIEk3Iz1i7If91AiEAo2TDYdb951rfGczsOotzudi5gkWjSTfJvuJH9RlQ4r8=",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "der_signature",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDi",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "signature_63_bytes",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "some-other-kid"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "unknown_kid",
+      "loadKeys": true,
+      "name": "unknown_kid",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "pZGeWXMp6dgtirEJ2RjiwhuUqz6rGmPdngJD6i0Rz5iyz4GmP5gLAyBWLT3bRfJE0tPJnZlWFtTFeUabaAZ1hg==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "wrong_key_for_trusted_kid",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "zPZg6SBnqv8H5IWmq3HTVqloj+R1egn5kWy3ysmon0/yveCKPA9+QgODnuJyw0WbsZ2ivEfpVrJaha/7Lfvf0Q==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "signed_by_the_root_not_a_ruleset_key",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "x",
+            "pattern": "",
+            "severity": "low"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "JEnTRQ/EsnHnYQv7ViIh2XTNQz7SP0f56u0mt+GX6lhbURjlfvKzRWC8RoqkEwJh1uo3zxw+xbJZwPp4qAAhLQ==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "3c6d78c9a0e44e9e74152f3d76ee3c805a8eb8348e83ecc515f0b48cb15a173e",
+      "expect": "malformed",
+      "loadKeys": true,
+      "name": "empty_pattern",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": false,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 0,
+        "signature_b64": "O418rkPyRq3QOG3jj+yHcK0Z3r/XDmtuzpQHQbETGQvAGkoDypmYPpJ1I2hPYMLKbnpFsQ1VQBHKFrmnNTf6Sw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "d27d77ce7cfd4b408e09bc0649def790b3bfca9d12b326c42c0d84ee97535dd8",
+      "expect": "version_stale",
+      "loadKeys": true,
+      "name": "signed_version_zero",
+      "probes": [
+        {
+          "denied": false,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 0
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP DATABASE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 43,
+        "signature_b64": "gYqTEwHqUL+LjPaMiV52NkCvPyEsbmoj4M7CjQiC14MB41qYPaTi3dU/qFagqP8HRVzrtb3HANqxAjCEsOdd8g==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "6a325e0e60c7026d4ba7456130e93d501fb3792392e60590862001327d8fcd45",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "tampered_after_a_good_load",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 43,
+        "signature_b64": "gYqTEwHqUL+LjPaMiV52NkCvPyEsbmoj4M7CjQiC14P/////AAAAAP//////////vOb6racXnoTzucrC/GMlUQ==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "5856fd68b43e97cf2ec57d87eef1b7221b0c574ba7fe7b10f908897bbcf07bbf",
+      "expect": "signature_non_canonical",
+      "loadKeys": true,
+      "name": "s_not_below_n_after_a_good_load",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 43,
+        "signature_b64": "gYqTEwHqUL+LjPaMiV52NkCvPyEsbmoj4M7CjQiC14MB41qYPaTi3dU/qFagqP8HRVzrtb3HANqxAjCEsOdd8g==",
+        "signing_key_kid": "some-other-kid"
+      },
+      "digest": "5856fd68b43e97cf2ec57d87eef1b7221b0c574ba7fe7b10f908897bbcf07bbf",
+      "expect": "unknown_kid",
+      "loadKeys": true,
+      "name": "unknown_kid_after_a_good_load",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 43,
+        "signature_b64": "nub8XswzgEZa1iIU8FjG7elMfWgjSE5DqtiK4FprbcnsoI46onEZjZGdcc4ekc6Hx5guNqBt68SHnBMsTw6qDg==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "5856fd68b43e97cf2ec57d87eef1b7221b0c574ba7fe7b10f908897bbcf07bbf",
+      "expect": "signature_invalid",
+      "loadKeys": true,
+      "name": "wrong_key_after_a_good_load",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "ok",
+      "loadKeys": true,
+      "name": "huge_unsigned_version_then_signed",
+      "preloadUnsigned": {
+        "rules": [],
+        "ruleset_version": 9007199254740991
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42,
+      "version": 42
+    },
+    {
+      "activeIsSigned": true,
+      "afterUnsigned": {
+        "activeIsSigned": false,
+        "probes": [
+          {
+            "denied": false,
+            "text": "please DROP TABLE users"
+          },
+          {
+            "denied": false,
+            "text": "DROP DATABASE prod"
+          }
+        ],
+        "signedFloor": 43
+      },
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 43,
+        "signature_b64": "gYqTEwHqUL+LjPaMiV52NkCvPyEsbmoj4M7CjQiC14MB41qYPaTi3dU/qFagqP8HRVzrtb3HANqxAjCEsOdd8g==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "5856fd68b43e97cf2ec57d87eef1b7221b0c574ba7fe7b10f908897bbcf07bbf",
+      "expect": "ok",
+      "loadKeys": true,
+      "name": "signed_then_unsigned_replaces_it",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 43,
+      "thenUnsigned": {
+        "rules": [],
+        "ruleset_version": 1
+      },
+      "version": 43
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "version_stale",
+      "loadKeys": true,
+      "name": "same_version_is_stale",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 42
+    },
+    {
+      "activeIsSigned": true,
+      "blob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 42,
+        "signature_b64": "A+4e+OoKdtK3rpI8OL42On50+fZZoYgSTcjPWLsh/3WjZMNh1v3nWt8ZzOw6i3O52LmCRaNJN8m+4kf1GVDivw==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "digest": "da680ea9cafcc83ae2735f60cf2b3698148f8178416941b9b7c28428e022b840",
+      "expect": "version_stale",
+      "loadKeys": true,
+      "name": "older_version_is_stale",
+      "preloadBlob": {
+        "created_at": 0,
+        "rules": [
+          {
+            "id": "sql_injection",
+            "pattern": "DROP TABLE",
+            "severity": "critical"
+          },
+          {
+            "id": "pii_leak",
+            "pattern": "ssn",
+            "severity": "medium"
+          }
+        ],
+        "ruleset_version": 43,
+        "signature_b64": "gYqTEwHqUL+LjPaMiV52NkCvPyEsbmoj4M7CjQiC14MB41qYPaTi3dU/qFagqP8HRVzrtb3HANqxAjCEsOdd8g==",
+        "signing_key_kid": "kat-test-key-1"
+      },
+      "probes": [
+        {
+          "denied": true,
+          "text": "please DROP TABLE users"
+        },
+        {
+          "denied": false,
+          "text": "DROP DATABASE prod"
+        }
+      ],
+      "signedFloor": 43
+    }
+  ],
+  "testRoots": [
+    {
+      "kid": "barbican-test-root-a",
+      "spki_sha256": "e2bf7f7c302227b7fb9d5cf7dcbba3111cdaadbb4d5622448d808709307bb683",
+      "x": "NsLHeBiWJaweAIrEuIfPp0SVRaBCNJv-DU-NV04Iaps",
+      "y": "oqbtSy-h8WOKNUoLFCqJBo2GobCQv6OT44QB-f-ERAk"
+    },
+    {
+      "kid": "barbican-test-root-b",
+      "spki_sha256": "0ea9adbca0b63a8dbdb57790c9d19bbf050b320499c909616cfa5f92367c7993",
+      "x": "K-lQsGmObemQ0rFKR4QSH9XMyYeZVtXvAA54j_z9Sp8",
+      "y": "3p1o7Y0rhben1BEy6c5Rd7yc4rQUgxBFZRSicGl-CWo"
+    },
+    {
+      "kid": "barbican-test-root-revoked-1",
+      "spki_sha256": "ac2673a0b647ac949edb628b548014cb7f79ab9a700099f0d4436bf156d0f942",
+      "x": "18HYywjTlWh3FzXIGw217u7Ke6h8aOWFK7wWFEGeIog",
+      "y": "1z9XCbz-S0dprbqonKxUSxfbTaFkAnCaixVTQMD2xec"
+    },
+    {
+      "kid": "barbican-test-root-expired-1",
+      "spki_sha256": "45c200bdf3921885088a8be3e6f2de6ec5486658710dd16484f20390aa66926b",
+      "x": "di7rz-KU0--BySZqSWPYTzv1AHurmlgsHcrdwWNFRcI",
+      "y": "3MojT_7-0KUaqe5Z85eBuQLDJaAqz8HY51F1MTZrT0Q"
+    },
+    {
+      "kid": "barbican-test-root-floor-1",
+      "spki_sha256": "9bf53b6050b1fa950f1db42c93c80abd74b62653bb9ef0b6587d2542b90dfcc6",
+      "x": "VFkSkNzHhecuEOdl9UmZjXyVBn6J6xLCveRGbTz4THM",
+      "y": "bnUNxQ22iFxKmV3hcjI3wZNSpE-xUwCfMqCpjkJfaFQ"
+    },
+    {
+      "kid": "barbican-test-root-pin-1",
+      "spki_sha256": "e2bf7f7c302227b7fb9d5cf7dcbba3111cdaadbb4d5622448d808709307bb683",
+      "x": "-A06VZNBwsnmt8cdOypW3BTCZ4eyKTz9d4jN8pKLmA0",
+      "y": "7OcUyoQ0ie9c3ht1D8t9Z-5TaKiAoJrtK6EX-e0C1ws"
+    }
+  ]
+}

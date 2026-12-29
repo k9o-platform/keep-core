@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "revoked_kids": [
+    "barbican-test-root-revoked-1"
+  ],
+  "roots": [
+    {
+      "alg": "ES256",
+      "kid": "barbican-test-root-a",
+      "min_payload_version": 2,
+      "not_after": "2030-01-01T00:00:00Z",
+      "not_before": "2026-01-01T00:00:00Z",
+      "spki_sha256": "e2bf7f7c302227b7fb9d5cf7dcbba3111cdaadbb4d5622448d808709307bb683",
+      "x": "NsLHeBiWJaweAIrEuIfPp0SVRaBCNJv-DU-NV04Iaps",
+      "y": "oqbtSy-h8WOKNUoLFCqJBo2GobCQv6OT44QB-f-ERAk"
+    },
+    {
+      "alg": "ES256",
+      "kid": "barbican-test-root-b",
+      "min_payload_version": 2,
+      "not_after": "2030-01-01T00:00:00Z",
+      "not_before": "2026-01-01T00:00:00Z",
+      "spki_sha256": "0ea9adbca0b63a8dbdb57790c9d19bbf050b320499c909616cfa5f92367c7993",
+      "x": "K-lQsGmObemQ0rFKR4QSH9XMyYeZVtXvAA54j_z9Sp8",
+      "y": "3p1o7Y0rhben1BEy6c5Rd7yc4rQUgxBFZRSicGl-CWo"
+    },
+    {
+      "alg": "ES256",
+      "kid": "barbican-test-root-revoked-1",
+      "min_payload_version": 2,
+      "not_after": "2030-01-01T00:00:00Z",
+      "not_before": "2026-01-01T00:00:00Z",
+      "spki_sha256": "ac2673a0b647ac949edb628b548014cb7f79ab9a700099f0d4436bf156d0f942",
+      "x": "18HYywjTlWh3FzXIGw217u7Ke6h8aOWFK7wWFEGeIog",
+      "y": "1z9XCbz-S0dprbqonKxUSxfbTaFkAnCaixVTQMD2xec"
+    },
+    {
+      "alg": "ES256",
+      "kid": "barbican-test-root-expired-1",
+      "min_payload_version": 2,
+      "not_after": "2026-06-01T00:00:00Z",
+      "not_before": "2025-01-01T00:00:00Z",
+      "spki_sha256": "45c200bdf3921885088a8be3e6f2de6ec5486658710dd16484f20390aa66926b",
+      "x": "di7rz-KU0--BySZqSWPYTzv1AHurmlgsHcrdwWNFRcI",
+      "y": "3MojT_7-0KUaqe5Z85eBuQLDJaAqz8HY51F1MTZrT0Q"
+    },
+    {
+      "alg": "ES256",
+      "kid": "barbican-test-root-floor-1",
+      "min_payload_version": 3,
+      "not_after": "2030-01-01T00:00:00Z",
+      "not_before": "2026-01-01T00:00:00Z",
+      "spki_sha256": "9bf53b6050b1fa950f1db42c93c80abd74b62653bb9ef0b6587d2542b90dfcc6",
+      "x": "VFkSkNzHhecuEOdl9UmZjXyVBn6J6xLCveRGbTz4THM",
+      "y": "bnUNxQ22iFxKmV3hcjI3wZNSpE-xUwCfMqCpjkJfaFQ"
+    },
+    {
+      "alg": "ES256",
+      "kid": "barbican-test-root-pin-1",
+      "min_payload_version": 2,
+      "not_after": "2030-01-01T00:00:00Z",
+      "not_before": "2026-01-01T00:00:00Z",
+      "spki_sha256": "e2bf7f7c302227b7fb9d5cf7dcbba3111cdaadbb4d5622448d808709307bb683",
+      "x": "-A06VZNBwsnmt8cdOypW3BTCZ4eyKTz9d4jN8pKLmA0",
+      "y": "7OcUyoQ0ie9c3ht1D8t9Z-5TaKiAoJrtK6EX-e0C1ws"
+    }
+  ]
+}

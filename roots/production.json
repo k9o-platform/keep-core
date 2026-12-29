@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "roots": [
+    {
+      "kid": "barbican-root-a",
+      "alg": "ES256",
+      "x": "3DqrzJulPQeMQXDEQXRFKZM_o3zsxXbLjPcnx_bt0oM",
+      "y": "jbe0TAI01g8nUCIzP6RQYSM8OOS7uahwDBrEyBv2Zfw",
+      "not_before": "2026-12-21T00:00:00Z",
+      "not_after": "2036-12-21T00:00:00Z",
+      "min_payload_version": 2,
+      "spki_sha256": "790467c968997c8da071aa83977b99541010a3c2dcdddcc1e4f54a2a79b7fab3"
+    },
+    {
+      "kid": "barbican-root-b",
+      "alg": "ES256",
+      "x": "JoqVQdzlTFVtXMBpGvzOKgpCDUzXcs15dQn58MUdong",
+      "y": "CzYRjw0FLER2MJqLk2FUnRGq_hfubdoShGHKasS8-VQ",
+      "not_before": "2026-12-21T00:00:00Z",
+      "not_after": "2036-12-21T00:00:00Z",
+      "min_payload_version": 2,
+      "spki_sha256": "8e8a3c41cd7d537fa70c716ddb32b17c46b591cf39ef410d85c7d6ba6359d3ee"
+    }
+  ],
+  "revoked_kids": []
+}
